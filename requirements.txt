@@ -1,0 +1,15 @@
+streamlit
+openai
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+pypdf
+pandas
+sqlalchemy
+tavily-python
+python-dotenv
+tiktoken
+langchain-community
+langchain-huggingface
+faiss-cpu
